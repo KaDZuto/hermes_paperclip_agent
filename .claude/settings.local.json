@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(sed -i '622s/.*/        resultText = `Ошибка при выполнении инструмента: ${err.message || err}`;/' main.js)",
+      "Bash(sed -i '628s/.*/      userMessage: `[Результат инструмента \"${call.name}\"]: ${resultText}\\\\n\\\\nТеперь дай обычный ответ пользователю на русском, в характере, и заверши блоком <live2d>.`,/' main.js)",
+      "Bash(python3 -c \"import httpx; print\\('httpx available'\\)\")",
+      "Bash(python -c \"import httpx; print\\('httpx available'\\)\")",
+      "Bash(curl *)",
+      "Bash(netstat -ano)",
+      "Bash(findstr :8009)",
+      "Bash(\"C:/Users/Alexius/Downloads/Asuna_Motion_VAD_final \\(2\\)/repo/server/venv/Scripts/python.exe\" -c \"import requests; print\\('requests available'\\)\")",
+      "Bash(\"C:/Users/Alexius/Downloads/Asuna_Motion_VAD_final \\(2\\)/repo/server/venv/Scripts/python.exe\" -c \"import httpx; print\\('httpx available'\\)\")",
+      "Bash(C:/Users/Alexius/Downloads/Asuna_Motion_VAD_final \\(2\\)/repo/server/venv/Scripts/python.exe *)",
+      "WebFetch(domain:habr.com)",
+      "WebSearch",
+      "Bash(find \"resources/models\" -name \"*.mtn\")",
+      "Bash(find \"C:/Users/Alexius/Downloads/Asuna_PT_TEST/AsunaTesting/resources/models\" -name \"*.mtn\")"
+    ]
+  }
+}

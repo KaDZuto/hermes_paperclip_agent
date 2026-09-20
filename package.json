@@ -1,0 +1,78 @@
+{
+  "name": "asuna-vectorheart-desktop",
+  "productName": "Asuna VectorHeart",
+  "version": "1.0.0",
+  "description": "Standalone desktop Live2D companion (Cubism 2) for Asuna, styled neo-vectorheart. Not a browser app — native transparent overlay window, tray control, offline LLM chat bridge.",
+  "main": "main.js",
+  "author": "you",
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder",
+    "dist:win": "electron-builder --win",
+    "dist:mac": "electron-builder --mac",
+    "dist:linux": "electron-builder --linux",
+    "check:syntax": "node scripts/check-syntax.js",
+    "check": "npm run check:syntax",
+    "build:vrm": "node scripts/build-vrm.js"
+  },
+  "devDependencies": {
+    "@pixiv/three-vrm": "^3.5.5",
+    "@pixiv/three-vrm-animation": "^3.5.5",
+    "electron": "44.4.0",
+    "electron-builder": "26.15.3",
+    "esbuild": "^0.28.2",
+    "three": "^0.169.0"
+  },
+  "build": {
+    "appId": "com.vectorheart.asuna",
+    "productName": "Asuna VectorHeart",
+    "files": [
+      "main.js",
+      "preload.js",
+      "llm.js",
+      "store.js",
+      "screenwatch.js",
+      "smalltalk.js",
+      "google_calendar.js",
+      "renderer/**/*",
+      "resources/**/*",
+      "server/**/*",
+      "tools/**/*",
+      "!resources/agent_skills_reference.py",
+      "!server/venv/**/*"
+    ],
+    "extraMetadata": {
+      "main": "main.js"
+    },
+    "win": {
+      "target": "nsis",
+      "icon": "build/icon.ico"
+    },
+    "mac": {
+      "target": "dmg",
+      "icon": "build/icon.png",
+      "category": "public.app-category.entertainment"
+    },
+    "linux": {
+      "target": [
+        "AppImage"
+      ],
+      "icon": "build/icon.png",
+      "category": "Game"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true
+    }
+  },
+  "dependencies": {
+    "axios": "^1.19.0",
+    "form-data": "^4.0.6"
+  },
+  "engines": {
+    "node": ">=26.8.0 <27",
+    "npm": ">=11.19.0 <12"
+  }
+}
