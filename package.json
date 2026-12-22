@@ -4,8 +4,8 @@
   "version": "1.0.0",
   "description": "Standalone desktop Live2D companion (Cubism 2) for Asuna, styled neo-vectorheart. Not a browser app — native transparent overlay window, tray control, offline LLM chat bridge.",
   "main": "main.js",
-  "author": "you",
-  "license": "UNLICENSED",
+  "author": "Alexius (KaDZuto)",
+  "license": "SEE LICENSE IN LICENSE",
   "private": true,
   "scripts": {
     "start": "electron .",
